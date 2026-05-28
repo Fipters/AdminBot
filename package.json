@@ -1,0 +1,18 @@
+{
+  "name": "regiment-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for logging regiment battle data",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "register": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "googleapis": "^172.0.0"
+  }
+}
